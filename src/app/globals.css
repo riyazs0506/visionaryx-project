@@ -51,9 +51,70 @@ body {
 }
 
 /* Outlined display text */
+/* ============================================================
+   VISIONARY X — HERO DISPLAY TYPE
+   ============================================================ */
+
+.vx-hero-line {
+  font-family: "Neue Montreal", sans-serif !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-synthesis: none !important;
+
+  text-transform: uppercase;
+  letter-spacing: -0.055em;
+
+  /*
+   * Prevent browser text rendering from substituting
+   * individual glyphs.
+   */
+  font-variant: normal;
+  font-feature-settings: normal;
+  font-kerning: normal;
+}
+
+/* ============================================================
+   OUTLINED STOP
+   ============================================================ */
+
 .text-outline {
+  display: inline-block;
+
+  /*
+   * IMPORTANT:
+   * Force exactly the same font file/weight as WORLD.
+   */
+  font-family: "Neue Montreal", sans-serif !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-synthesis: none !important;
+
+  font-variant: normal;
+  font-feature-settings: normal;
+  font-kerning: normal;
+
+  text-transform: uppercase;
+
+  /*
+   * Match WORLD exactly.
+   */
+  letter-spacing: -0.055em;
+
+  /*
+   * Outline only.
+   */
   color: transparent;
-  -webkit-text-stroke: 1px rgba(251, 250, 247, 0.35);
+  -webkit-text-fill-color: transparent;
+
+  -webkit-text-stroke: 2px rgba(251, 250, 247, 0.40);
+  text-stroke: 2px rgba(251, 250, 247, 0.40);
+
+  /*
+   * Prevent any inherited transform/scale
+   * from changing the glyph proportions.
+   */
+  transform: none;
+  font-stretch: normal;
 }
 
 /* Star twinkle used by the CSS starfield sprinkles */
